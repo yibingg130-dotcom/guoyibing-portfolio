@@ -1,0 +1,86 @@
+/* Contact 增强：复制按钮 + 微信二维码 + 间距微调（不动原有结构） */
+
+/* 内容整体上移：缩小联系区顶部留白 */
+.contact__inner {
+  padding-block: 84px 72px;
+}
+.contact__cards {
+  margin-top: 44px;
+}
+
+/* 卡片右上角复制按钮 */
+.contact-card {
+  position: relative;
+  padding-right: 56px;
+}
+.contact-copy {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid #43102e1f;
+  border-radius: 10px;
+  background: #ffffffcc;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.25s, transform 0.25s, box-shadow 0.25s, background 0.25s;
+}
+.contact-copy img {
+  width: 15px;
+  height: 15px;
+  display: block;
+  pointer-events: none;
+}
+.contact-copy:hover {
+  opacity: 1;
+  background: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px -12px #43102e66;
+}
+.contact-copy.is-copied {
+  opacity: 1;
+  background: #fff;
+  width: auto;
+  min-width: 30px;
+  padding: 0 8px;
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #7b2a52;
+}
+
+/* 微信二维码 */
+.contact-qr {
+  margin-top: 40px;
+  display: grid;
+  place-items: center;
+}
+.contact-qr img {
+  width: 176px;
+  height: 176px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #ffffffe6;
+  border-radius: 18px;
+  box-shadow: 0 24px 48px -20px #43102e4d;
+}
+
+/* 底部横条整体下移 */
+.contact__bottom {
+  margin-top: clamp(88px, 9vw, 136px);
+}
+
+@media (width <= 768px) {
+  .contact__inner {
+    padding-block: 72px 64px;
+  }
+  .contact-qr img {
+    width: 156px;
+    height: 156px;
+  }
+}
