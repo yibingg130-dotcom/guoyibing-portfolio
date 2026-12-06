@@ -11,7 +11,7 @@
     form.classList.toggle('multiline-draft', multiline);
     input.style.height = '0px';
     const naturalHeight = input.scrollHeight;
-    const height = active || !multiline ? 48 : Math.min(178, Math.max(94.5, naturalHeight));
+    const height = active || !multiline ? 48 : 42;
     input.style.height = height + 'px';
     input.style.overflowY = naturalHeight > height ? 'auto' : 'hidden';
     form.dataset.composerState = active ? taskStatus : !hasText ? 'empty' : multiline ? 'multiline' : 'single';
