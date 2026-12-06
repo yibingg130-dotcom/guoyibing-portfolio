@@ -1,0 +1,21 @@
+/* Composer states from Figma 63:1866, 144:917, 142:339 and 144:1043. */
+#composer { position:relative; display:flex; gap:0; width:100%; min-height:48px; height:auto; border-radius:16px; background:#fff; }
+#composer .text-entry { flex:1; display:block; min-height:48px; width:100%; background:transparent; overflow:visible; }
+#composer>#reset { position:absolute; z-index:2; left:10px; bottom:10px; width:28px; height:28px; flex:none; margin:0; padding:0; background:transparent; border-radius:50%; }
+#composer #reset img { width:28px; height:28px; }
+#composer #input { min-height:48px; max-height:178px; padding:13.5px 46px; border-radius:16px; font-size:15px; line-height:21px; }
+#composer .text-entry #send { right:7px; bottom:9px; width:30px; height:30px; padding:0; background:none; }
+#composer .text-entry #send img { display:block; transform:rotate(-44.35deg) skewX(1.3deg); }
+#composer .text-entry #voice { right:12px; bottom:12px; width:24px; height:24px; margin:0; padding:0; background:none; }
+#composer.multiline-draft #input { min-height:94.5px; padding:10px 6px 36.5px 10px; }
+#composer.multiline-draft>#reset { bottom:7px; }
+#composer.multiline-draft .text-entry #send { bottom:8px; }
+.screen .shortcuts { margin-bottom:12px; }
+.screen:has(#composer[data-composer-state="empty"]) .shortcuts,
+.screen.generation-mode .shortcuts { margin-bottom:8px; }
+.generation-mode #composer #input { min-height:48px; max-height:48px; padding:13.5px 80px 13.5px 51px; }
+.generation-mode #composer .text-entry #voice { right:43px; bottom:12px; width:24px; height:24px; }
+.generation-mode #composer .text-entry .generation-toggle { right:12px; bottom:12px; }
+.screen main { padding-bottom:var(--composer-footer-height,140px); }
+#composer.voice-ready { background:transparent; gap:12px; }
+#composer [hidden] { display:none!important; }
