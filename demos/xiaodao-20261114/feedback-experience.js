@@ -25,7 +25,7 @@
     const reaction = votes.get(el.dataset.voteKey) || '';
     const image = art[reaction] || art.neutral;
     el.innerHTML = '<div class="result-votes" data-reaction="' + reaction + '"><span class="vote-strip" aria-hidden="true"><img src="' + image + '" alt=""></span>' + ['like', 'dislike'].map(v =>
-      '<button type="button" class="result-vote ' + v + '" data-vote="' + v + '" aria-label="' + (v === 'like' ? '赞' : '吐槽') + '" aria-pressed="' + (reaction === v) + '"></button>'
+      '<button type="button" class="result-vote ' + v + '" data-vote="' + v + '" aria-label="' + (v === 'like' ? '赞' : '吐槽') + '" aria-pressed="' + (reaction === v) + '"><img class="vote-neutral" src="assets/vote-' + v + '-neutral-20261206.svg" alt=""><img class="vote-active" src="assets/vote-' + v + '-active-20261206.svg" alt=""></button>'
     ).join('') + '</div>';
     if (refresh) el.append(refresh);
     return el;

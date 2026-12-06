@@ -1,0 +1,22 @@
+/* Figma 139:127, 61:719 and 62:875, in the existing 390px phone. */
+.condition-choices { gap:14px; }
+.condition-choices button { min-width:76px; color:#48415f; }
+.condition-choices.has-selection button:not(.selected) { color:#bebebe; }
+.condition-choices button.selected { min-width:94px; border:1px solid #9c7ef8; color:#48415f; background:#fff; }
+.condition-row.has-value .condition-title { color:#bebebe; }
+.condition-row.has-value .condition-icon { opacity:.45; }
+.condition-value { color:#48415f; }
+.condition-budget-unit { display:none; color:#48415f; font-size:16px; font-weight:700; margin-left:-9px; margin-right:10px; }
+.condition-row.has-budget .condition-budget-unit { display:inline; }
+.condition-row.has-budget .condition-value { padding-right:10px; }
+.precise-product .product-title { margin-left:6.0606061cqi; margin-right:5.7239057cqi; }
+.precise-product .major-price { left:6.0606061cqi; }
+.precise-product .product-detail { right:5.7239057cqi; }
+.precise-product .major-delivery { right:5.7239057cqi; }
+.result-tools { min-height:22px; }
+.result-votes,.result-votes:not([data-reaction=""]) { flex:0 0 52px; width:52px; height:22px; display:flex; gap:8px; padding:0; }
+.result-votes .vote-strip { display:none; }
+.result-votes .result-vote.like,.result-votes .result-vote.dislike { position:relative; inset:auto; flex:0 0 22px; width:22px; height:22px; border-radius:3px; }
+.result-vote img { display:block; }
+.result-vote .vote-active,.result-vote[aria-pressed="true"] .vote-neutral { display:none; }
+.result-vote[aria-pressed="true"] .vote-active { display:block; }
