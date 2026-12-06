@@ -16,7 +16,7 @@
 .result-tools { min-height:22px; }
 .result-votes,.result-votes:not([data-reaction=""]) { flex:0 0 52px; width:52px; height:22px; display:flex; gap:8px; padding:0; }
 .result-votes .vote-strip { display:none; }
-.result-votes .result-vote.like,.result-votes .result-vote.dislike { position:relative; inset:auto; flex:0 0 22px; width:22px; height:22px; border-radius:3px; }
+.result-votes .result-vote.like,.result-votes .result-vote.dislike { position:static; inset:auto; flex:0 0 22px; width:22px; height:22px; border-radius:3px; }
 .result-vote img { display:block; }
 .result-vote .vote-active,.result-vote[aria-pressed="true"] .vote-neutral { display:none; }
 .result-vote[aria-pressed="true"] .vote-active { display:block; }
