@@ -7,8 +7,8 @@
 #composer .text-entry #send { right:7px; bottom:9px; width:30px; height:30px; padding:0; background:none; }
 #composer .text-entry #send img { display:block; transform:rotate(-44.35deg) skewX(1.3deg); }
 #composer .text-entry #voice { right:12px; bottom:12px; width:24px; height:24px; margin:0; padding:0; background:none; }
-#composer.multiline-draft .text-entry { min-height:94.5px; }
-#composer.multiline-draft #input { min-height:42px; max-height:42px; margin-top:10px; padding:0 6px 0 10px; border-radius:0; }
+#composer.multiline-draft .text-entry { min-height:calc(var(--draft-text-height,42px) + 52.5px); }
+#composer.multiline-draft #input { min-height:42px; max-height:63px; margin-top:10px; padding:0 6px 0 10px; border-radius:0; }
 #composer.multiline-draft>#reset { bottom:7px; }
 #composer.multiline-draft .text-entry #send { bottom:8px; }
 .screen .shortcuts { margin-bottom:12px; }
