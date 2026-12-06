@@ -11,8 +11,6 @@
 #composer.multiline-draft>#reset { bottom:7px; }
 #composer.multiline-draft .text-entry #send { bottom:8px; }
 .screen .shortcuts { margin-bottom:12px; }
-.screen:has(#composer[data-composer-state="empty"]) .shortcuts,
-.screen.generation-mode .shortcuts { margin-bottom:8px; }
 .generation-mode #composer #input { min-height:48px; max-height:48px; padding:13.5px 80px 13.5px 51px; }
 .generation-mode #composer .text-entry #voice { right:43px; bottom:12px; width:24px; height:24px; }
 .generation-mode #composer .text-entry .generation-toggle { right:12px; bottom:12px; }
